@@ -1,4 +1,4 @@
-//Developer: Chris Foderingham
+//Developer: Ashton Scruggs
 // Implementing Interactive Behaviors within the project code to make it functional and actionable.
 function toggleMenu() {
   const menu = document.getElementById("navMenu");
