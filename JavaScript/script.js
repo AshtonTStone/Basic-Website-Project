@@ -31,7 +31,7 @@ function loadSection(elementID, filePath) {
             return response.txt();
         })
         .then(function (data) {
-            document.getElementById(elementId).innerHTML = data;
+            document.getElementById("elementId").innerHTML = data;
         })
         .catch(function (error) {
             console.log("Error Loading Section:", error);
